@@ -41,6 +41,7 @@ Can you find it? <a href="https://marynakamysheva.com/work/computer-vision">How 
 
 - **[vlm-eval](https://github.com/MarinaKam/vlm-eval)**: can an open model replace your paid vision API? Test it on your own images and prompts.
 - **[Claude Code plugins](https://github.com/MarinaKam/dev-digest-ai-marketplace)**: four plugins that take a feature from spec to review. [Browse the catalog](https://marinakam.github.io/dev-digest-ai-marketplace/)
+- **[RHF Form Studio](https://github.com/MarinaKam/rhf-form-studio)**: describe a form in JSON, render it with your own React components. [Try the live demo](https://marynakamysheva.com/demos/config-studio/index.html)
 - **[storage-migration](https://github.com/MarinaKam/storage-migration)**: move files to Cloudflare R2, then read them back to prove nothing changed.
 
 ## What I work with

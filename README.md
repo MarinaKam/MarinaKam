@@ -54,6 +54,6 @@ Can you find it? <a href="https://marynakamysheva.com/work/computer-vision">How 
 
 Los Angeles, open to remote and hybrid roles.
 
-[Portfolio](https://marynakamysheva.com) · [Résumé](https://marynakamysheva.com/Maryna_Kamysheva_Senior_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/marie-kam/)
+[marynakamysheva.com](https://marynakamysheva.com/from/github) · [Résumé](https://marynakamysheva.com/Maryna_Kamysheva_Senior_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/marie-kam/)
 
 *Living room photo: ColinVanDervort, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped, tags added.*

@@ -1,0 +1,59 @@
+# Hi, I'm Maryna 👋
+
+**Frontend Architecture, AI Engineer & Product Platforms**
+
+AI tools that know when to ask a human.
+
+10 years in software: from training and testing the models to the screens where people decide whether to trust them.
+
+## Try something
+
+Nothing to install, no sign-up.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://devdigest-demo.vercel.app/"><img src="images/devdigest.png" alt="DevDigest: an AI review of a pull request, with a score and risk areas"></a>
+<h3><a href="https://devdigest-demo.vercel.app/">An AI code reviewer that has to show the line</a></h3>
+Built on a course starter. I added side-by-side agents, tests made from real verdicts, an MCP server and reviews in GitHub Actions. <a href="https://marynakamysheva.com/work/devdigest">How it works</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://marynakamysheva.com/live/document-editing"><img src="images/documents.png" alt="An invoice next to a form that edits its values"></a>
+<h3><a href="https://marynakamysheva.com/live/document-editing">Change one number in a PDF. Leave the rest alone.</a></h3>
+It also reads filled forms, and asks when a tick is unclear. I set the rules and the checks, AI agents wrote most of the code. <a href="https://marynakamysheva.com/work/document-editing">How it works</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://marynakamysheva.com/live/photo-listing"><img src="images/photos.png" alt="A living room photo with tags on the fireplace and the windows"></a>
+<h3><a href="https://marynakamysheva.com/live/photo-listing">The model tagged these photos. One tag is wrong.</a></h3>
+Can you find it? <a href="https://marynakamysheva.com/work/computer-vision">How I train and check vision models</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://marynakamysheva.com/live/geospatial"><img src="images/map.png" alt="A map of Lisbon with homes scored by what matters to you"></a>
+<h3><a href="https://marynakamysheva.com/live/geospatial">Parks or cafés? Move a slider, the city re-ranks.</a></h3>
+160 invented homes on a real map of Lisbon. <a href="https://marynakamysheva.com/work/geospatial-search">How it works</a>
+</td>
+</tr>
+</table>
+
+## Read the code
+
+- **[vlm-eval](https://github.com/MarinaKam/vlm-eval)**: can an open model replace your paid vision API? Test it on your own images and prompts.
+- **[Claude Code plugins](https://github.com/MarinaKam/dev-digest-ai-marketplace)**: four plugins that take a feature from spec to review. [Browse the catalog](https://marinakam.github.io/dev-digest-ai-marketplace/)
+- **[rhf-dynamic-forms](https://github.com/olegkrachun/rhf-dynamic-form)**: describe a form in JSON, render it with your own components. Built together with [Oleh Krachun](https://github.com/olegkrachun), published on [npm](https://www.npmjs.com/package/rhf-dynamic-forms).
+- **[storage-migration](https://github.com/MarinaKam/storage-migration)**: move files to Cloudflare R2, then read them back to prove nothing changed.
+
+## What I work with
+
+**AI:** RAG, LangChain, agents, evals, MCP servers, YOLO, Gemini, Claude Code<br>
+**Frontend:** React, TypeScript, Next.js, design systems, Mapbox GL<br>
+**Behind it:** Python, Django, PostgreSQL, Docker, Google Cloud
+
+## Say hi
+
+Los Angeles, open to remote and hybrid roles.
+
+[Portfolio](https://marynakamysheva.com) · [Résumé](https://marynakamysheva.com/Maryna_Kamysheva_Senior_Software_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/marie-kam/)
+
+*Living room photo: ColinVanDervort, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped, tags added.*

@@ -13,24 +13,24 @@ Nothing to install, no sign-up.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://devdigest-demo.vercel.app/"><img src="images/code-review.jpg" alt="DevDigest: an AI review of a pull request, with a score and risk areas"></a>
+<a href="https://devdigest-demo.vercel.app/"><img src="https://cdn.jsdelivr.net/gh/MarinaKam/MarinaKam@90bdb11c320b956e5a27325a1382498a75c6f034/images/code-review.jpg" alt="DevDigest: an AI review of a pull request, with a score and risk areas"></a>
 <h3><a href="https://devdigest-demo.vercel.app/">An AI code reviewer that has to show the line</a></h3>
 Built on a course starter. I added side-by-side agents, tests made from real verdicts, an MCP server and reviews in GitHub Actions. <a href="https://marynakamysheva.com/work/devdigest">How it works</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://marynakamysheva.com/live/document-editing"><img src="images/invoice-editor.jpg" alt="An invoice next to a form that edits its values"></a>
+<a href="https://marynakamysheva.com/live/document-editing"><img src="https://cdn.jsdelivr.net/gh/MarinaKam/MarinaKam@90bdb11c320b956e5a27325a1382498a75c6f034/images/invoice-editor.jpg" alt="An invoice next to a form that edits its values"></a>
 <h3><a href="https://marynakamysheva.com/live/document-editing">Change one number in a PDF. Leave the rest alone.</a></h3>
 It also reads filled forms, and asks when a tick is unclear. I set the rules and the checks, AI agents wrote most of the code. <a href="https://marynakamysheva.com/work/document-editing">How it works</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://marynakamysheva.com/live/photo-listing"><img src="images/photo-tags.jpg" alt="A living room photo with tags on the fireplace and the windows"></a>
+<a href="https://marynakamysheva.com/live/photo-listing"><img src="https://cdn.jsdelivr.net/gh/MarinaKam/MarinaKam@90bdb11c320b956e5a27325a1382498a75c6f034/images/photo-tags.jpg" alt="A living room photo with tags on the fireplace and the windows"></a>
 <h3><a href="https://marynakamysheva.com/live/photo-listing">The model tagged these photos. One tag is wrong.</a></h3>
 Can you find it? <a href="https://marynakamysheva.com/work/computer-vision">How I train and check vision models</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://marynakamysheva.com/live/geospatial"><img src="images/city-map.jpg" alt="A map of Lisbon with homes scored by what matters to you"></a>
+<a href="https://marynakamysheva.com/live/geospatial"><img src="https://cdn.jsdelivr.net/gh/MarinaKam/MarinaKam@90bdb11c320b956e5a27325a1382498a75c6f034/images/city-map.jpg" alt="A map of Lisbon with homes scored by what matters to you"></a>
 <h3><a href="https://marynakamysheva.com/live/geospatial">Parks or cafés? Move a slider, the city re-ranks.</a></h3>
 160 invented homes on a real map of Lisbon. <a href="https://marynakamysheva.com/work/geospatial-search">How it works</a>
 </td>
